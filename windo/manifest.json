@@ -1,15 +1,15 @@
 {
- "ver": 2026112915,
+ "ver": 2026112923,
  "date": "2026-11-29",
- "notes": "Exam questions now carry topic and sub-topic (Synonyms → words A–B …), for the topic / sub-topic lists and their quizzes",
+ "notes": "v110 bank: 2 new exams",
  "words": 3927,
  "examQuestions": 2849,
  "cats": {
-  "syn": 495,
+  "syn": 496,
   "idiom": 805,
   "ant": 418,
   "blank": 559,
-  "one": 226,
+  "one": 225,
   "mean": 346
  },
  "dict": {
@@ -17,8 +17,8 @@
   "size": 1020349
  },
  "exam": {
-  "sha1": "0957bae3e5a69d048611b3281383ba98c9d9dde8",
-  "size": 366898
+  "sha1": "e1ec8aa3515388ee42276a06263f5d7296b6cd48",
+  "size": 355152
  },
  "books": {
   "sha1": "2eb30cbec3bea4a04aacc186d29e000c9efb53f9",

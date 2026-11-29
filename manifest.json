@@ -1,16 +1,16 @@
 {
- "ver": 2026112605,
- "date": "2026-11-26",
- "notes": "v109: SEARCH coding question merged (43rd BCS + Security Printing 2026)",
- "exams": 790,
- "questions": 60475,
+ "ver": 2026112923,
+ "date": "2026-11-29",
+ "notes": "v110: 2 new exams — CAAB Senior Officer (27.11.2026) and Office Assistant (28.11.2026); 48 new questions, 81 merged, 61 older duplicate copies merged",
+ "exams": 792,
+ "questions": 60462,
  "q": {
-  "sha1": "bf7adedc90388d5979ba324e9dfc29478da5d16c",
-  "size": 5196537
+  "sha1": "c9788ee2f9360f4a1a69e10ffdc16cf4be17d27f",
+  "size": 5197020
  },
  "x": {
-  "sha1": "09d259113c26eb56917edbb161fec109c4bb0503",
-  "size": 6206711
+  "sha1": "a74abe4292bd00cdbf45544952424dce099533f2",
+  "size": 6204313
  },
  "img": [
   {
