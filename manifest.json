@@ -1,12 +1,12 @@
 {
- "ver": 2026112923,
- "date": "2026-11-29",
- "notes": "v110: 2 new exams — CAAB Senior Officer (27.11.2026) and Office Assistant (28.11.2026); 48 new questions, 81 merged, 61 older duplicate copies merged",
+ "ver": 2026113000,
+ "date": "2026-11-30",
+ "notes": "v111: 28.11.2026 office assistant exam is BJSC (name, exam taker, ministry)",
  "exams": 792,
  "questions": 60462,
  "q": {
-  "sha1": "c9788ee2f9360f4a1a69e10ffdc16cf4be17d27f",
-  "size": 5197020
+  "sha1": "9292c76aa7e8e896982b751bcfcaed8c074cb062",
+  "size": 5197198
  },
  "x": {
   "sha1": "a74abe4292bd00cdbf45544952424dce099533f2",
