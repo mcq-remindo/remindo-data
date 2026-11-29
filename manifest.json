@@ -1,16 +1,16 @@
 {
- "ver": 2026113000,
+ "ver": 2026113001,
  "date": "2026-11-30",
- "notes": "v111: 28.11.2026 office assistant exam is BJSC (name, exam taker, ministry)",
+ "notes": "v112: English synonyms fully inspected (580 questions): answers, tags, explanations; 25 duplicates merged",
  "exams": 792,
- "questions": 60462,
+ "questions": 60437,
  "q": {
-  "sha1": "9292c76aa7e8e896982b751bcfcaed8c074cb062",
-  "size": 5197198
+  "sha1": "e9da5e22b2953b14456e09944a93ce490ad108a1",
+  "size": 5195808
  },
  "x": {
-  "sha1": "a74abe4292bd00cdbf45544952424dce099533f2",
-  "size": 6204313
+  "sha1": "b6424586a1c55d29a9901b4803785f2c90e1c810",
+  "size": 6208882
  },
  "img": [
   {
