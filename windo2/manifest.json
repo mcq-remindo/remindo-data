@@ -1,7 +1,7 @@
 {
- "ver": 2026113018,
+ "ver": 2026113023,
  "date": "2026-11-30",
- "notes": "v117",
+ "notes": "Windo v1.5.6: BCS/Bank exam tags for Home filters",
  "words": 3927,
  "examQuestions": 2784,
  "cats": {
@@ -17,8 +17,8 @@
   "size": 1020349
  },
  "exam": {
-  "sha1": "37ccbe996f8a372c6cd6d2773e38de25cbec269f",
-  "size": 372833
+  "sha1": "de8cdbc808c3d95eed7a4d666ea875a76e6060f6",
+  "size": 374709
  },
  "books": {
   "sha1": "2eb30cbec3bea4a04aacc186d29e000c9efb53f9",
