@@ -1,16 +1,16 @@
 {
- "ver": 2026113011,
+ "ver": 2026113012,
  "date": "2026-11-30",
- "notes": "v113: decisions on 20 flagged synonym questions",
+ "notes": "v114: 7 synonym questions with no correct option now show none",
  "exams": 792,
  "questions": 60437,
  "q": {
-  "sha1": "1f8f44e96ace19c5d83e7c6a0c0fd1b8106b3750",
-  "size": 5195931
+  "sha1": "e52c43823e99e85b853fb2cd945e93f58719e534",
+  "size": 5195977
  },
  "x": {
-  "sha1": "80e3e17dbbe12bac72fb6680d65df9ad0cd06b6c",
-  "size": 6208895
+  "sha1": "7bccfcb3d809af4d26aaf356aef7fface8c7f956",
+  "size": 6208922
  },
  "img": [
   {
