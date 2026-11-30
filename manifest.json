@@ -1,16 +1,16 @@
 {
- "ver": 2026120101,
+ "ver": 2026120102,
  "date": "2026-12-01",
- "notes": "v119: decisions on v118 flagged antonym questions",
+ "notes": "v120: BARD 2025 Q83 prodigal fixed (merged)",
  "exams": 792,
- "questions": 60160,
+ "questions": 60159,
  "q": {
-  "sha1": "04093099c6894418662aa1bafb4f9ce27f351fa9",
-  "size": 5182285
+  "sha1": "4d92e666b85c9a808a8d6dfa328c79fc12a3bb16",
+  "size": 5182277
  },
  "x": {
-  "sha1": "672d53f995e4e9d5d2d398c44b7546841a2f4b17",
-  "size": 6209602
+  "sha1": "d164700bd18586ae88ae2c1cbf8f75fd0303bbb0",
+  "size": 6209395
  },
  "img": [
   {
