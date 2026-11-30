@@ -1,15 +1,15 @@
 {
- "ver": 2026113016,
+ "ver": 2026113017,
  "date": "2026-11-30",
- "notes": "পাশাপাশি: একই প্রশ্নের ভিন্ন অপশন",
+ "notes": "v116: ডুপ্লিকেট মার্জ",
  "words": 3927,
- "examQuestions": 2794,
+ "examQuestions": 2785,
  "cats": {
   "syn": 407,
-  "idiom": 809,
-  "ant": 445,
-  "blank": 563,
-  "one": 227,
+  "idiom": 807,
+  "ant": 442,
+  "blank": 561,
+  "one": 225,
   "mean": 343
  },
  "dict": {
@@ -17,8 +17,8 @@
   "size": 1020349
  },
  "exam": {
-  "sha1": "db57e6f6258fc17556f0b00c37c34efb1d6615da",
-  "size": 373171
+  "sha1": "02c7f886edbeeb72f4748f5659a0c436b921721d",
+  "size": 372152
  },
  "books": {
   "sha1": "2eb30cbec3bea4a04aacc186d29e000c9efb53f9",
