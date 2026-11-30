@@ -1,0 +1,27 @@
+{
+ "ver": 2026113013,
+ "date": "2026-11-30",
+ "notes": "v115: টপিক/সাব-টপিক, আন্ডারলাইন (windo2)",
+ "words": 3927,
+ "examQuestions": 2794,
+ "cats": {
+  "syn": 407,
+  "idiom": 809,
+  "ant": 445,
+  "blank": 563,
+  "one": 227,
+  "mean": 343
+ },
+ "dict": {
+  "sha1": "88bb8a3ccbb44dc9e66df1201a739d31c7e1f737",
+  "size": 1020349
+ },
+ "exam": {
+  "sha1": "d4d884913612daa030023b328ab4aacdfbbc0a7a",
+  "size": 374107
+ },
+ "books": {
+  "sha1": "2eb30cbec3bea4a04aacc186d29e000c9efb53f9",
+  "size": 16616
+ }
+}
