@@ -1,24 +1,24 @@
 {
- "ver": 2026113023,
- "date": "2026-11-30",
- "notes": "Windo v1.5.6: BCS/Bank exam tags for Home filters",
+ "ver": 2026120100,
+ "date": "2026-12-01",
+ "notes": "v118: Antonyms full inspection + Remindo W49 report",
  "words": 3927,
- "examQuestions": 2784,
+ "examQuestions": 2746,
  "cats": {
-  "syn": 407,
-  "idiom": 807,
-  "ant": 442,
-  "blank": 561,
+  "syn": 405,
+  "idiom": 805,
+  "ant": 409,
+  "blank": 562,
   "one": 225,
-  "mean": 342
+  "mean": 340
  },
  "dict": {
   "sha1": "88bb8a3ccbb44dc9e66df1201a739d31c7e1f737",
   "size": 1020349
  },
  "exam": {
-  "sha1": "bcc767b2000719c9adb8984f4c2c520c224f16da",
-  "size": 374066
+  "sha1": "7355d2104288e9ac5919fa5c9901a000edd5e9c2",
+  "size": 383469
  },
  "books": {
   "sha1": "2eb30cbec3bea4a04aacc186d29e000c9efb53f9",

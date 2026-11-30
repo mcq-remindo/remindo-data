@@ -1,16 +1,16 @@
 {
- "ver": 2026113018,
- "date": "2026-11-30",
- "notes": "v117: বাকি ৮টি ডুপ্লিকেট মার্জ",
+ "ver": 2026120100,
+ "date": "2026-12-01",
+ "notes": "v118: Antonyms full inspection + Remindo W49 report",
  "exams": 792,
- "questions": 60188,
+ "questions": 60160,
  "q": {
-  "sha1": "07b926f262a75f6470a272e3f690aeabc7fb9da9",
-  "size": 5183791
+  "sha1": "cd1de0557a315c80c53d56e773a77483c10fee72",
+  "size": 5182267
  },
  "x": {
-  "sha1": "4f4b47410aa59736fe44706b798cc70c7279e171",
-  "size": 6202524
+  "sha1": "413caf9a07649a4d8e3cf260ff66c06e630eb153",
+  "size": 6209393
  },
  "img": [
   {
