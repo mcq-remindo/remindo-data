@@ -1,13 +1,13 @@
 {
- "ver": 2026113001,
+ "ver": 2026113011,
  "date": "2026-11-30",
- "notes": "v112 bank",
+ "notes": "v113 bank",
  "words": 3927,
- "examQuestions": 2820,
+ "examQuestions": 2809,
  "cats": {
-  "syn": 428,
+  "syn": 418,
   "idiom": 809,
-  "ant": 447,
+  "ant": 446,
   "blank": 565,
   "one": 228,
   "mean": 343
@@ -17,8 +17,8 @@
   "size": 1020349
  },
  "exam": {
-  "sha1": "7832deddcd0b1166cf9f45d9013587b587a953fb",
-  "size": 364302
+  "sha1": "4936737e27138d0e351c3b188f64d1a308a65ca1",
+  "size": 362676
  },
  "books": {
   "sha1": "2eb30cbec3bea4a04aacc186d29e000c9efb53f9",
