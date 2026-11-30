@@ -1,15 +1,15 @@
 {
- "ver": 2026113012,
+ "ver": 2026113013,
  "date": "2026-11-30",
- "notes": "v114 bank",
+ "notes": "v115: রিপোর্ট ও অটো ব্যাখ্যা যাচাই",
  "words": 3927,
- "examQuestions": 2803,
+ "examQuestions": 2794,
  "cats": {
-  "syn": 412,
+  "syn": 407,
   "idiom": 809,
-  "ant": 446,
-  "blank": 565,
-  "one": 228,
+  "ant": 445,
+  "blank": 563,
+  "one": 227,
   "mean": 343
  },
  "dict": {
@@ -17,8 +17,8 @@
   "size": 1020349
  },
  "exam": {
-  "sha1": "23aafd50e13588f8ff81419d193c487029066a5f",
-  "size": 361752
+  "sha1": "deead4bc027fc8c0c96ad3f3b936f0d0cb5f2683",
+  "size": 361395
  },
  "books": {
   "sha1": "2eb30cbec3bea4a04aacc186d29e000c9efb53f9",

@@ -1,16 +1,16 @@
 {
- "ver": 2026113012,
+ "ver": 2026113013,
  "date": "2026-11-30",
- "notes": "v114: 7 synonym questions with no correct option now show none",
+ "notes": "v115: রিপোর্ট ও অটো ব্যাখ্যা যাচাই, উত্তর/ব্যাখ্যা/ট্যাগ সংশোধন",
  "exams": 792,
- "questions": 60437,
+ "questions": 60428,
  "q": {
-  "sha1": "e52c43823e99e85b853fb2cd945e93f58719e534",
-  "size": 5195977
+  "sha1": "c08575148560ab533d8ae5e9097246b583f1aba8",
+  "size": 5195464
  },
  "x": {
-  "sha1": "7bccfcb3d809af4d26aaf356aef7fface8c7f956",
-  "size": 6208922
+  "sha1": "e203e9769f6d0a7571cca61038b5ec4e7c09a62d",
+  "size": 6216562
  },
  "img": [
   {
