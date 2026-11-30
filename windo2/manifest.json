@@ -1,7 +1,7 @@
 {
- "ver": 2026113013,
+ "ver": 2026113016,
  "date": "2026-11-30",
- "notes": "v115: টপিক/সাব-টপিক, আন্ডারলাইন (windo2)",
+ "notes": "পাশাপাশি: একই প্রশ্নের ভিন্ন অপশন",
  "words": 3927,
  "examQuestions": 2794,
  "cats": {
@@ -17,8 +17,8 @@
   "size": 1020349
  },
  "exam": {
-  "sha1": "d4d884913612daa030023b328ab4aacdfbbc0a7a",
-  "size": 374107
+  "sha1": "2f3bf4ebc76b78a56facec12454325adfa26c72a",
+  "size": 373804
  },
  "books": {
   "sha1": "2eb30cbec3bea4a04aacc186d29e000c9efb53f9",
