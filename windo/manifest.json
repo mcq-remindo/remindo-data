@@ -1,24 +1,24 @@
 {
- "ver": 2026120102,
+ "ver": 2026120115,
  "date": "2026-12-01",
- "notes": "v120: BARD 2025 Q83 prodigal fixed (merged)",
+ "notes": "v121: Vocabulary & Word Meanings inspection + W49 report + auto explanations",
  "words": 3927,
- "examQuestions": 2744,
+ "examQuestions": 2636,
  "cats": {
-  "syn": 406,
-  "idiom": 805,
-  "ant": 406,
-  "blank": 562,
-  "one": 225,
-  "mean": 340
+  "syn": 474,
+  "idiom": 846,
+  "ant": 414,
+  "blank": 570,
+  "one": 253,
+  "mean": 79
  },
  "dict": {
   "sha1": "88bb8a3ccbb44dc9e66df1201a739d31c7e1f737",
   "size": 1020349
  },
  "exam": {
-  "sha1": "cd82a334a987dd416a1fd02345b2db35c75565fe",
-  "size": 383312
+  "sha1": "1dae0ad7415c416978785aed68b3d385c634a3bb",
+  "size": 372167
  },
  "books": {
   "sha1": "2eb30cbec3bea4a04aacc186d29e000c9efb53f9",
