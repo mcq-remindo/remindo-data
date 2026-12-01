@@ -1,16 +1,16 @@
 {
- "ver": 2026120120,
+ "ver": 2026120122,
  "date": "2026-12-01",
- "notes": "v124c: flagged answers (adjective, get nervous) + Y2K to ICT",
+ "notes": "v125: One-word Substitution & Proverbs inspection",
  "exams": 792,
- "questions": 60144,
+ "questions": 60138,
  "q": {
-  "sha1": "e61ac62e6d27f820a86470d970081a75435e54a1",
-  "size": 5180368
+  "sha1": "6c6ecc8d7d9537e1a69dd7c80ff6f70f4d043658",
+  "size": 5179731
  },
  "x": {
-  "sha1": "e9ab5ff5406c3ef2c26e5297d2c72a8dd36a592a",
-  "size": 6214904
+  "sha1": "5b1e9a5ad05b86a08171ed68f3c86e69b0c12f12",
+  "size": 6222733
  },
  "img": [
   {
