@@ -1,14 +1,14 @@
 {
- "ver": 2026120116,
+ "ver": 2026120117,
  "date": "2026-12-01",
- "notes": "v122: W49 report (abbreviations moved to their subjects)",
+ "notes": "v123: sontoron pronunciation + meaningful sequence questions",
  "words": 3927,
- "examQuestions": 2635,
+ "examQuestions": 2634,
  "cats": {
   "syn": 474,
   "idiom": 846,
   "ant": 414,
-  "blank": 570,
+  "blank": 569,
   "one": 253,
   "mean": 78
  },
@@ -17,8 +17,8 @@
   "size": 1020349
  },
  "exam": {
-  "sha1": "1b716911e9360a90bbca79c33d8abee5bbcacb41",
-  "size": 373520
+  "sha1": "5ad0629bff4bffdc4060a5ec764ba8275296990b",
+  "size": 373386
  },
  "books": {
   "sha1": "2eb30cbec3bea4a04aacc186d29e000c9efb53f9",
