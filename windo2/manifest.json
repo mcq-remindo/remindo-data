@@ -1,24 +1,24 @@
 {
- "ver": 2026120201,
+ "ver": 2026120202,
  "date": "2026-12-02",
- "notes": "v128",
+ "notes": "v129",
  "words": 3927,
- "examQuestions": 2565,
+ "examQuestions": 2337,
  "cats": {
-  "syn": 480,
-  "idiom": 850,
-  "ant": 414,
-  "blank": 569,
-  "one": 174,
-  "mean": 78
+  "syn": 485,
+  "idiom": 928,
+  "ant": 415,
+  "one": 194,
+  "mean": 101,
+  "blank": 214
  },
  "dict": {
   "sha1": "88bb8a3ccbb44dc9e66df1201a739d31c7e1f737",
   "size": 1020349
  },
  "exam": {
-  "sha1": "beca3e12dde0eca0b324f2b31b0398626374da0e",
-  "size": 369557
+  "sha1": "6807b99cc3c26b389f198a071ba8a8f2ffc206ac",
+  "size": 340986
  },
  "books": {
   "sha1": "2eb30cbec3bea4a04aacc186d29e000c9efb53f9",

@@ -1,16 +1,16 @@
 {
- "ver": 2026120201,
+ "ver": 2026120202,
  "date": "2026-12-02",
- "notes": "v128: user report W49 — 14 duplicate merges, ICT retag",
+ "notes": "v129: Analogy separated; Sentence Completion reviewed",
  "exams": 792,
- "questions": 60125,
+ "questions": 60060,
  "q": {
-  "sha1": "d15246c66045266c4e93cec759c1e1218038bfdd",
-  "size": 5179246
+  "sha1": "a16cec0140f79f78d3bd9ebed5e20592cdcfe944",
+  "size": 5172001
  },
  "x": {
-  "sha1": "d47b528e7397b4e37725f7f088263fb1d3a05ec0",
-  "size": 6221419
+  "sha1": "d6c3a5e5e7f5b5d1d5dd6510eea090dd6aec144b",
+  "size": 6222093
  },
  "img": [
   {
