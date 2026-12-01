@@ -1,16 +1,16 @@
 {
- "ver": 2026120123,
+ "ver": 2026120124,
  "date": "2026-12-01",
- "notes": "v126: v125 flag decisions",
+ "notes": "v127: graph question original options",
  "exams": 792,
  "questions": 60138,
  "q": {
-  "sha1": "bf060ecac923bf277447a0a07562d59aa356677b",
-  "size": 5179718
+  "sha1": "8ed0f72ac6ac916195f71398cc71cbe6fc5b87e5",
+  "size": 5179722
  },
  "x": {
-  "sha1": "836ec70fb3109baca61cdd5b42e570599111d863",
-  "size": 6222888
+  "sha1": "0c01bfce2f96e0211b1db06db704ac280ff9d0fe",
+  "size": 6222908
  },
  "img": [
   {
