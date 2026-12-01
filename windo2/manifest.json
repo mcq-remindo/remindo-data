@@ -1,24 +1,24 @@
 {
- "ver": 2026120115,
+ "ver": 2026120116,
  "date": "2026-12-01",
- "notes": "v121: Vocabulary & Word Meanings inspection + W49 report + auto explanations",
+ "notes": "v122: W49 report (abbreviations moved to their subjects)",
  "words": 3927,
- "examQuestions": 2636,
+ "examQuestions": 2635,
  "cats": {
   "syn": 474,
   "idiom": 846,
   "ant": 414,
   "blank": 570,
   "one": 253,
-  "mean": 79
+  "mean": 78
  },
  "dict": {
   "sha1": "88bb8a3ccbb44dc9e66df1201a739d31c7e1f737",
   "size": 1020349
  },
  "exam": {
-  "sha1": "b0e9afd3b2996c2a4c82f8ca87990a8d63b4bd7d",
-  "size": 373640
+  "sha1": "1b716911e9360a90bbca79c33d8abee5bbcacb41",
+  "size": 373520
  },
  "books": {
   "sha1": "2eb30cbec3bea4a04aacc186d29e000c9efb53f9",

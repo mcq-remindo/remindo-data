@@ -1,16 +1,16 @@
 {
- "ver": 2026120115,
+ "ver": 2026120116,
  "date": "2026-12-01",
- "notes": "v121: Vocabulary & Word Meanings inspection + W49 report + auto explanations",
+ "notes": "v122: W49 report (abbreviations moved to their subjects)",
  "exams": 792,
  "questions": 60144,
  "q": {
-  "sha1": "ab716d76b736c73b2eabf85d4472c6b2e364a130",
-  "size": 5180252
+  "sha1": "8dca67e141c2218d9cd0bfee2d5859a178765721",
+  "size": 5180289
  },
  "x": {
-  "sha1": "73e1a13af4f214f2fee7cb29b72df373e66b7e1d",
-  "size": 6214714
+  "sha1": "797e87b7944847bc6858fa16f050d25a5f8ea94b",
+  "size": 6214766
  },
  "img": [
   {
