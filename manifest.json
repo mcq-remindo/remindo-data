@@ -1,16 +1,16 @@
 {
- "ver": 2026120202,
- "date": "2026-12-02",
- "notes": "v129: Analogy separated; Sentence Completion reviewed",
- "exams": 792,
- "questions": 60060,
+ "ver": 2026120302,
+ "date": "2026-12-03",
+ "notes": "v130: Textiles Junior Instructor 30.11.2026 (79 new, 21 merged)",
+ "exams": 793,
+ "questions": 60139,
  "q": {
-  "sha1": "a16cec0140f79f78d3bd9ebed5e20592cdcfe944",
-  "size": 5172001
+  "sha1": "f42a8dd64084ee9ba541f8f0adddb5d6cdd1afb3",
+  "size": 5179004
  },
  "x": {
-  "sha1": "d6c3a5e5e7f5b5d1d5dd6510eea090dd6aec144b",
-  "size": 6222093
+  "sha1": "cb63945f40d631bd3a3b35eabe4405cf0d378e47",
+  "size": 6230467
  },
  "img": [
   {
