@@ -1,16 +1,16 @@
 {
- "ver": 2026120302,
+ "ver": 2026120303,
  "date": "2026-12-03",
- "notes": "v130: Textiles Junior Instructor 30.11.2026 (79 new, 21 merged)",
+ "notes": "v131: taxonomy fixes for Textiles 30.11.2026, answer updates (Padma, Madaripur, A|D)",
  "exams": 793,
  "questions": 60139,
  "q": {
-  "sha1": "f42a8dd64084ee9ba541f8f0adddb5d6cdd1afb3",
-  "size": 5179004
+  "sha1": "de27fb7212cffbc5102a636cdacb40acdfdbb22f",
+  "size": 5178616
  },
  "x": {
-  "sha1": "cb63945f40d631bd3a3b35eabe4405cf0d378e47",
-  "size": 6230467
+  "sha1": "bef2cc2b94e2fc9462d7030ba062e5983dbf5f53",
+  "size": 6230956
  },
  "img": [
   {
