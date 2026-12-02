@@ -1,16 +1,16 @@
 {
- "ver": 2026120303,
+ "ver": 2026120304,
  "date": "2026-12-03",
- "notes": "v131: taxonomy fixes for Textiles 30.11.2026, answer updates (Padma, Madaripur, A|D)",
+ "notes": "v132: merge 2 duplicate pairs, fix rivers answer",
  "exams": 793,
- "questions": 60139,
+ "questions": 60137,
  "q": {
-  "sha1": "de27fb7212cffbc5102a636cdacb40acdfdbb22f",
-  "size": 5178616
+  "sha1": "1ca21edff8f1d2c562538fed92a6a94ff59edf75",
+  "size": 5178315
  },
  "x": {
-  "sha1": "bef2cc2b94e2fc9462d7030ba062e5983dbf5f53",
-  "size": 6230956
+  "sha1": "31ae9406c3da4d7ff1675fc9b97b55bd109f6a83",
+  "size": 6231236
  },
  "img": [
   {
