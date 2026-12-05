@@ -1,16 +1,16 @@
 {
- "ver": 2026120605,
+ "ver": 2026120606,
  "date": "2026-12-06",
- "notes": "v138: English topic order fixed (Sentence Completion, Analogy in syllabus place)",
+ "notes": "v139: 47th BCS Q164 corrected (x^3+8/x^3 = 28√5)",
  "exams": 795,
  "questions": 60102,
  "q": {
-  "sha1": "c51b90fd178184c3c1c30ce094a77fa42dc72254",
-  "size": 5177901
+  "sha1": "f3bbbf3e596001266484b4a1cc820114d513a2c4",
+  "size": 5177917
  },
  "x": {
-  "sha1": "0b8e193d7b93089be39c46584ce9dc64e1fd45b6",
-  "size": 6236908
+  "sha1": "557a7883a9c7236579bc7df89db21a4925d1dffb",
+  "size": 6236978
  },
  "img": [
   {
