@@ -1,15 +1,15 @@
 {
- "ver": 2026120600,
+ "ver": 2026120601,
  "date": "2026-12-06",
- "notes": "v133: W49 report fixes",
+ "notes": "v134: CAAB + Ansar VDP exams",
  "words": 3927,
- "examQuestions": 2333,
+ "examQuestions": 2335,
  "cats": {
-  "syn": 485,
-  "idiom": 919,
-  "ant": 417,
+  "syn": 486,
+  "idiom": 917,
+  "ant": 418,
   "one": 196,
-  "mean": 102,
+  "mean": 104,
   "blank": 214
  },
  "dict": {
@@ -17,8 +17,8 @@
   "size": 1020349
  },
  "exam": {
-  "sha1": "b122510bae8d31c7ce2dea58824f6fc640c87eef",
-  "size": 338904
+  "sha1": "a44363f3d831282528d6c8a971ac91c3f1794a63",
+  "size": 339929
  },
  "books": {
   "sha1": "2eb30cbec3bea4a04aacc186d29e000c9efb53f9",

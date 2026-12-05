@@ -1,16 +1,16 @@
 {
- "ver": 2026120600,
+ "ver": 2026120601,
  "date": "2026-12-06",
- "notes": "v133: W49 report fixes",
- "exams": 793,
- "questions": 60067,
+ "notes": "v134: CAAB + Ansar VDP exams",
+ "exams": 795,
+ "questions": 60105,
  "q": {
-  "sha1": "d4d5e2bf474af775478396f5ae2146995d447171",
-  "size": 5173659
+  "sha1": "8cd07b6fbb14ca3a4817361048b330fc2ab3030c",
+  "size": 5177752
  },
  "x": {
-  "sha1": "152a4cab8b0fe2e96d566c6c49055b72117e8030",
-  "size": 6229145
+  "sha1": "732cd2e705978b1c17f4adcf93126bd62f9b3ed0",
+  "size": 6236881
  },
  "img": [
   {
