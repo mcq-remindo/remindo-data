@@ -1,12 +1,12 @@
 {
- "ver": 2026120604,
+ "ver": 2026120605,
  "date": "2026-12-06",
- "notes": "v137: 2026 exam dates",
+ "notes": "v138: English topic order fixed (Sentence Completion, Analogy in syllabus place)",
  "exams": 795,
  "questions": 60102,
  "q": {
-  "sha1": "63c68c4c57cf698258ba3279eb93d8bff7abd09d",
-  "size": 5177699
+  "sha1": "c51b90fd178184c3c1c30ce094a77fa42dc72254",
+  "size": 5177901
  },
  "x": {
   "sha1": "0b8e193d7b93089be39c46584ce9dc64e1fd45b6",
