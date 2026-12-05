@@ -1,16 +1,16 @@
 {
- "ver": 2026120601,
+ "ver": 2026120602,
  "date": "2026-12-06",
- "notes": "v134: CAAB + Ansar VDP exams",
+ "notes": "v135: user decisions",
  "exams": 795,
- "questions": 60105,
+ "questions": 60102,
  "q": {
-  "sha1": "8cd07b6fbb14ca3a4817361048b330fc2ab3030c",
-  "size": 5177752
+  "sha1": "91a9754c3744db03d1c717337895dc467b3765de",
+  "size": 5177577
  },
  "x": {
-  "sha1": "732cd2e705978b1c17f4adcf93126bd62f9b3ed0",
-  "size": 6236881
+  "sha1": "0b8e193d7b93089be39c46584ce9dc64e1fd45b6",
+  "size": 6236908
  },
  "img": [
   {

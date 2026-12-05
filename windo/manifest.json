@@ -1,7 +1,7 @@
 {
- "ver": 2026120601,
+ "ver": 2026120602,
  "date": "2026-12-06",
- "notes": "v134: CAAB + Ansar VDP exams",
+ "notes": "v135: user decisions",
  "words": 3927,
  "examQuestions": 2335,
  "cats": {
@@ -17,8 +17,8 @@
   "size": 1020349
  },
  "exam": {
-  "sha1": "a44363f3d831282528d6c8a971ac91c3f1794a63",
-  "size": 339929
+  "sha1": "8373a3ee4b5df6b6113c3c9f907157a3dc12bd67",
+  "size": 339951
  },
  "books": {
   "sha1": "2eb30cbec3bea4a04aacc186d29e000c9efb53f9",
