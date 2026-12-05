@@ -1,14 +1,14 @@
 {
- "ver": 2026120302,
- "date": "2026-12-03",
- "notes": "v131: Textiles 30.11.2026 vocabulary categories",
+ "ver": 2026120600,
+ "date": "2026-12-06",
+ "notes": "v133: W49 report fixes",
  "words": 3927,
- "examQuestions": 2339,
+ "examQuestions": 2333,
  "cats": {
   "syn": 485,
-  "idiom": 928,
-  "ant": 416,
-  "one": 194,
+  "idiom": 919,
+  "ant": 417,
+  "one": 196,
   "mean": 102,
   "blank": 214
  },
@@ -17,8 +17,8 @@
   "size": 1020349
  },
  "exam": {
-  "sha1": "f12f06826a29a4b35c69a16b2d6026d2fc18818a",
-  "size": 339655
+  "sha1": "b122510bae8d31c7ce2dea58824f6fc640c87eef",
+  "size": 338904
  },
  "books": {
   "sha1": "2eb30cbec3bea4a04aacc186d29e000c9efb53f9",

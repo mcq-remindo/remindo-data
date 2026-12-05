@@ -1,16 +1,16 @@
 {
- "ver": 2026120304,
- "date": "2026-12-03",
- "notes": "v132: merge 2 duplicate pairs, fix rivers answer",
+ "ver": 2026120600,
+ "date": "2026-12-06",
+ "notes": "v133: W49 report fixes",
  "exams": 793,
- "questions": 60137,
+ "questions": 60067,
  "q": {
-  "sha1": "1ca21edff8f1d2c562538fed92a6a94ff59edf75",
-  "size": 5178315
+  "sha1": "d4d5e2bf474af775478396f5ae2146995d447171",
+  "size": 5173659
  },
  "x": {
-  "sha1": "31ae9406c3da4d7ff1675fc9b97b55bd109f6a83",
-  "size": 6231236
+  "sha1": "152a4cab8b0fe2e96d566c6c49055b72117e8030",
+  "size": 6229145
  },
  "img": [
   {
