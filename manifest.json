@@ -1,12 +1,12 @@
 {
- "ver": 2026120602,
+ "ver": 2026120603,
  "date": "2026-12-06",
- "notes": "v135: user decisions",
+ "notes": "v136: BPSC exams under PSC Non-Cadre",
  "exams": 795,
  "questions": 60102,
  "q": {
-  "sha1": "91a9754c3744db03d1c717337895dc467b3765de",
-  "size": 5177577
+  "sha1": "e0b2ef808facb872ba5e121c31a317d22b414a9a",
+  "size": 5177691
  },
  "x": {
   "sha1": "0b8e193d7b93089be39c46584ce9dc64e1fd45b6",
