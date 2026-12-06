@@ -1,7 +1,7 @@
 {
- "ver": 2026120602,
+ "ver": 2026120609,
  "date": "2026-12-06",
- "notes": "v135: user decisions",
+ "notes": "v140: sync",
  "words": 3927,
  "examQuestions": 2335,
  "cats": {
@@ -17,8 +17,8 @@
   "size": 1020349
  },
  "exam": {
-  "sha1": "88e471e4df95e2da4954bafb19b81c7db988b797",
-  "size": 341548
+  "sha1": "1be50b61152a87e8427c83ff8593c7c0baace818",
+  "size": 347432
  },
  "books": {
   "sha1": "2eb30cbec3bea4a04aacc186d29e000c9efb53f9",

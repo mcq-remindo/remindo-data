@@ -1,16 +1,16 @@
 {
- "ver": 2026120606,
+ "ver": 2026120610,
  "date": "2026-12-06",
- "notes": "v139: 47th BCS Q164 corrected (x^3+8/x^3 = 28√5)",
+ "notes": "v140: auto explanations reviewed; user decisions",
  "exams": 795,
  "questions": 60102,
  "q": {
-  "sha1": "f3bbbf3e596001266484b4a1cc820114d513a2c4",
-  "size": 5177917
+  "sha1": "06948c3a10379b6fec2159fe35dd12be501dbd03",
+  "size": 5178116
  },
  "x": {
-  "sha1": "557a7883a9c7236579bc7df89db21a4925d1dffb",
-  "size": 6236978
+  "sha1": "ed6deb2c15291d9d0f91f5830db437c50ecd609e",
+  "size": 6268426
  },
  "img": [
   {
