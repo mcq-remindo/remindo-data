@@ -1,16 +1,16 @@
 {
- "ver": 2026120610,
- "date": "2026-12-06",
- "notes": "v140: auto explanations reviewed; user decisions",
+ "ver": 2026120715,
+ "date": "2026-12-07",
+ "notes": "v141: W49 report",
  "exams": 795,
- "questions": 60102,
+ "questions": 60100,
  "q": {
-  "sha1": "06948c3a10379b6fec2159fe35dd12be501dbd03",
-  "size": 5178116
+  "sha1": "01521810904ed77dcf32c47216750eb5b6daa921",
+  "size": 5177598
  },
  "x": {
-  "sha1": "ed6deb2c15291d9d0f91f5830db437c50ecd609e",
-  "size": 6268426
+  "sha1": "fda74edddb37e217ece4fea51a4af09336c36975",
+  "size": 6269909
  },
  "img": [
   {
