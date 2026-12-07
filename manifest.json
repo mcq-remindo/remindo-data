@@ -1,16 +1,16 @@
 {
- "ver": 2026120715,
+ "ver": 2026120717,
  "date": "2026-12-07",
- "notes": "v141: W49 report",
+ "notes": "v142: W49 report part 2",
  "exams": 795,
- "questions": 60100,
+ "questions": 60090,
  "q": {
-  "sha1": "01521810904ed77dcf32c47216750eb5b6daa921",
-  "size": 5177598
+  "sha1": "cee36332cd322497b8741f238e3b5911fc7e8bdf",
+  "size": 5176787
  },
  "x": {
-  "sha1": "fda74edddb37e217ece4fea51a4af09336c36975",
-  "size": 6269909
+  "sha1": "576eb3ab779b55c211606b9f347cb993f6942a1e",
+  "size": 6271579
  },
  "img": [
   {
