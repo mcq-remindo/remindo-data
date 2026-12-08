@@ -1,16 +1,16 @@
 {
- "ver": 2026120717,
- "date": "2026-12-07",
- "notes": "v142: W49 report part 2",
+ "ver": 2026120821,
+ "date": "2026-12-08",
+ "notes": "v143: W50 report (31 merges, 67 re-tags, 13 answers corrected)",
  "exams": 795,
- "questions": 60090,
+ "questions": 60059,
  "q": {
-  "sha1": "cee36332cd322497b8741f238e3b5911fc7e8bdf",
-  "size": 5176787
+  "sha1": "f1e68e85153343cfad1dc9ff1eaaea5de6a3a554",
+  "size": 5174253
  },
  "x": {
-  "sha1": "576eb3ab779b55c211606b9f347cb993f6942a1e",
-  "size": 6271579
+  "sha1": "0ad4ca71bdd575873a1fa3b38069e6c6c9b1fe8f",
+  "size": 6279890
  },
  "img": [
   {
@@ -18,6 +18,13 @@
    "size": 8614,
    "files": [
     "40BCS-199_q.webp"
+   ]
+  },
+  {
+   "pack": "img_2026120821.zip",
+   "size": 5786,
+   "files": [
+    "CtKGOjAJ4hDOJiJ3_q.webp"
    ]
   }
  ]
