@@ -1,16 +1,16 @@
 {
- "ver": 2026120914,
- "date": "2026-12-09",
- "notes": "v144: Idioms & Phrases full review (38 merges, 18 answers, 566 re-tags, 1029 explanations) + 2 user decisions",
+ "ver": 2026121000,
+ "date": "2026-12-10",
+ "notes": "v145: W50 report part 2 (ICT network/internet/email etc.), sub-topic reviews, Idioms flag decisions",
  "exams": 795,
- "questions": 60021,
+ "questions": 59930,
  "q": {
-  "sha1": "23ac885ee539e078b46938d169248882d91998c7",
-  "size": 5169979
+  "sha1": "a514c410de886a1fa8b262458c148419986604b4",
+  "size": 5163183
  },
  "x": {
-  "sha1": "165ad42b574eaf02f897e827970d8b8d52cb7d8b",
-  "size": 6258932
+  "sha1": "c2f47ac32e7c4f2bdca122666ca6c83362e5b21f",
+  "size": 6260372
  },
  "img": [
   {
