@@ -1,16 +1,16 @@
 {
  "ver": 2026121000,
  "date": "2026-12-10",
- "notes": "v145: W50 report part 2 (ICT network/internet/email etc.), sub-topic reviews, Idioms flag decisions",
+ "notes": "v146: W50 report part 3 (abbreviations, SQL), v145 flag decisions, 2 cross-language duplicates",
  "exams": 795,
- "questions": 59930,
+ "questions": 59914,
  "q": {
-  "sha1": "a514c410de886a1fa8b262458c148419986604b4",
-  "size": 5163183
+  "sha1": "23be0793c63408cee3d5d910a49574175d9c03d4",
+  "size": 5162334
  },
  "x": {
-  "sha1": "c2f47ac32e7c4f2bdca122666ca6c83362e5b21f",
-  "size": 6260372
+  "sha1": "e17bd761825dca0b8da54f65c264a09d5c749f27",
+  "size": 6260082
  },
  "img": [
   {

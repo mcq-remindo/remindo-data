@@ -1,7 +1,7 @@
 {
  "ver": 2026121000,
  "date": "2026-12-10",
- "notes": "Exam vocab synced with Remindo v145",
+ "notes": "Exam vocab synced with Remindo v146",
  "words": 3927,
  "examQuestions": 2178,
  "cats": {
@@ -17,7 +17,7 @@
   "size": 1020349
  },
  "exam": {
-  "sha1": "337a50fbed1aa08de489bc9cbf6b749fb91478e2",
+  "sha1": "55a859ab703c50cd22c102773171130efefbffd0",
   "size": 324868
  },
  "books": {
