@@ -1,24 +1,24 @@
 {
- "ver": 2026120821,
- "date": "2026-12-08",
- "notes": "v143: sync",
+ "ver": 2026120914,
+ "date": "2026-12-09",
+ "notes": "v144: idioms review",
  "words": 3927,
- "examQuestions": 2336,
+ "examQuestions": 2181,
  "cats": {
-  "syn": 486,
-  "idiom": 918,
-  "ant": 418,
-  "one": 196,
-  "mean": 104,
-  "blank": 214
+  "syn": 595,
+  "idiom": 557,
+  "ant": 420,
+  "mean": 176,
+  "blank": 221,
+  "one": 212
  },
  "dict": {
   "sha1": "88bb8a3ccbb44dc9e66df1201a739d31c7e1f737",
   "size": 1020349
  },
  "exam": {
-  "sha1": "c37411032df9ce6c996a34422e379f5507e8c20a",
-  "size": 345706
+  "sha1": "7acb0edf96b97b45713c46bfc00d976402499524",
+  "size": 324889
  },
  "books": {
   "sha1": "2eb30cbec3bea4a04aacc186d29e000c9efb53f9",

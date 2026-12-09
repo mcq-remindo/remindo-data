@@ -1,16 +1,16 @@
 {
- "ver": 2026120821,
- "date": "2026-12-08",
- "notes": "v143: W50 report (31 merges, 67 re-tags, 13 answers corrected)",
+ "ver": 2026120914,
+ "date": "2026-12-09",
+ "notes": "v144: Idioms & Phrases full review (38 merges, 18 answers, 566 re-tags, 1029 explanations) + 2 user decisions",
  "exams": 795,
- "questions": 60059,
+ "questions": 60021,
  "q": {
-  "sha1": "f1e68e85153343cfad1dc9ff1eaaea5de6a3a554",
-  "size": 5174253
+  "sha1": "23ac885ee539e078b46938d169248882d91998c7",
+  "size": 5169979
  },
  "x": {
-  "sha1": "0ad4ca71bdd575873a1fa3b38069e6c6c9b1fe8f",
-  "size": 6279890
+  "sha1": "165ad42b574eaf02f897e827970d8b8d52cb7d8b",
+  "size": 6258932
  },
  "img": [
   {
