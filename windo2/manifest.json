@@ -1,7 +1,7 @@
 {
- "ver": 2026121001,
+ "ver": 2026121022,
  "date": "2026-12-10",
- "notes": "Exam vocab synced with Remindo v146",
+ "notes": "v147: Windo data unchanged (database version sync)",
  "words": 3927,
  "examQuestions": 2178,
  "cats": {
