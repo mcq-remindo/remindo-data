@@ -1,12 +1,12 @@
 {
- "ver": 2026121111,
+ "ver": 2026121114,
  "date": "2026-12-11",
- "notes": "v150: Windo data unchanged (database version sync)",
+ "notes": "৫১তম বিসিএস (বিশেষ) প্রিলিমিনারির ইংরেজি শব্দভান্ডারের প্রশ্ন যুক্ত",
  "words": 3927,
- "examQuestions": 2178,
+ "examQuestions": 2180,
  "cats": {
-  "syn": 594,
-  "idiom": 554,
+  "syn": 595,
+  "idiom": 555,
   "ant": 420,
   "mean": 176,
   "blank": 222,
@@ -17,8 +17,8 @@
   "size": 1020349
  },
  "exam": {
-  "sha1": "a09196c0e4f2d9866ff2dbbea399c0d519e31de3",
-  "size": 327219
+  "sha1": "3d06846f3e65dd33678ab84e36ea422aa21445c1",
+  "size": 327482
  },
  "books": {
   "sha1": "2eb30cbec3bea4a04aacc186d29e000c9efb53f9",
