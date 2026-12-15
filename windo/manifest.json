@@ -1,7 +1,7 @@
 {
- "ver": 2026121601,
+ "ver": 2026121602,
  "date": "2026-12-16",
- "notes": "Bangla vocabulary refresh from reviewed bank",
+ "notes": "বাংলা ভাষা ৩০০১–৪০০০ রিভিউ: প্রকৃতি-প্রত্যয়, সমাস, লিঙ্গ, বচন, ক্রিয়ার কাল — উত্তর সংশোধন, পূর্ণাঙ্গ ব্যাখ্যা, ডুপ্লিকেট একীভূত",
  "words": 3927,
  "examQuestions": 2180,
  "cats": {
@@ -17,7 +17,7 @@
   "size": 1020349
  },
  "exam": {
-  "sha1": "cdd2a3d18efe80d8cfb0e221eab7233adc023dac",
+  "sha1": "647d58684a3bb1e7c65d1e5de85b8ece28d07389",
   "size": 325416
  },
  "books": {
