@@ -1,6 +1,6 @@
 {
- "ver": 2026121503,
- "date": "2026-12-15",
+ "ver": 2026121601,
+ "date": "2026-12-16",
  "notes": "Bangla vocabulary refresh from reviewed bank",
  "words": 3927,
  "examQuestions": 2180,
@@ -17,7 +17,7 @@
   "size": 1020349
  },
  "exam": {
-  "sha1": "e22c51e0639aaa19d610a0337e5c3e35d4575e7a",
+  "sha1": "cdd2a3d18efe80d8cfb0e221eab7233adc023dac",
   "size": 325416
  },
  "books": {
