@@ -1,14 +1,14 @@
 {
- "ver": 2026121501,
- "date": "2026-12-14",
- "notes": "বাংলা ভাষা ১–১০০০ হালনাগাদ",
+ "ver": 2026121502,
+ "date": "2026-12-15",
+ "notes": "Bangla vocabulary refresh from reviewed bank",
  "words": 3927,
- "examQuestions": 2181,
+ "examQuestions": 2180,
  "cats": {
   "syn": 595,
   "idiom": 555,
   "ant": 421,
-  "mean": 176,
+  "mean": 175,
   "blank": 222,
   "one": 212
  },
@@ -17,8 +17,8 @@
   "size": 1020349
  },
  "exam": {
-  "sha1": "63b3e9aadaf19882a53a7bd3f5ea43b458f59f50",
-  "size": 327923
+  "sha1": "7d6b696281bc1a7c6ba2ba25250a496e5dbf9c14",
+  "size": 327764
  },
  "books": {
   "sha1": "2eb30cbec3bea4a04aacc186d29e000c9efb53f9",
