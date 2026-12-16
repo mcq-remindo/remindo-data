@@ -1,24 +1,24 @@
 {
- "ver": 2026121605,
+ "ver": 2026121606,
  "date": "2026-12-16",
- "notes": "আপনার ৪১টি সিদ্ধান্ত প্রয়োগ (বাংলা ভাষা) ও ডুপ্লিকেট একীভূত",
+ "notes": "v165: নতুন ৪০ পরীক্ষার শব্দ যুক্ত",
  "words": 3927,
- "examQuestions": 2180,
+ "examQuestions": 2388,
  "cats": {
-  "syn": 595,
-  "idiom": 555,
-  "ant": 421,
-  "mean": 175,
-  "blank": 222,
-  "one": 212
+  "syn": 654,
+  "idiom": 593,
+  "ant": 464,
+  "mean": 183,
+  "blank": 259,
+  "one": 235
  },
  "dict": {
   "sha1": "88bb8a3ccbb44dc9e66df1201a739d31c7e1f737",
   "size": 1020349
  },
  "exam": {
-  "sha1": "1fd64e7b85dd551b794da29e2a0bfa67102f51e1",
-  "size": 327764
+  "sha1": "52617165e75c00ba7b1ad80d270003b140e0db37",
+  "size": 353559
  },
  "books": {
   "sha1": "2eb30cbec3bea4a04aacc186d29e000c9efb53f9",
