@@ -1,14 +1,14 @@
 {
- "ver": 2026121608,
- "date": "2026-12-16",
- "notes": "v167",
+ "ver": 2026122001,
+ "date": "2026-12-20",
+ "notes": "v168",
  "words": 3927,
- "examQuestions": 2388,
+ "examQuestions": 2419,
  "cats": {
-  "syn": 654,
-  "idiom": 593,
-  "ant": 464,
-  "mean": 183,
+  "syn": 666,
+  "idiom": 594,
+  "ant": 470,
+  "mean": 195,
   "blank": 259,
   "one": 235
  },
@@ -17,8 +17,8 @@
   "size": 1020349
  },
  "exam": {
-  "sha1": "63fa154ac155879c1b642a29971a36380be66122",
-  "size": 353559
+  "sha1": "2bc56665492ba79e2f87dfeb753c99a3c31d1a6b",
+  "size": 357930
  },
  "books": {
   "sha1": "2eb30cbec3bea4a04aacc186d29e000c9efb53f9",
