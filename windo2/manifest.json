@@ -1,7 +1,7 @@
 {
- "ver": 2026122001,
+ "ver": 2026122002,
  "date": "2026-12-20",
- "notes": "v168",
+ "notes": "v169",
  "words": 3927,
  "examQuestions": 2419,
  "cats": {
@@ -17,7 +17,7 @@
   "size": 1020349
  },
  "exam": {
-  "sha1": "2bc56665492ba79e2f87dfeb753c99a3c31d1a6b",
+  "sha1": "e64626eb8863118309bd40d38fb5c601fde1083f",
   "size": 357930
  },
  "books": {
