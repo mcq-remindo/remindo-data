@@ -1,7 +1,7 @@
 {
- "ver": 2026122005,
+ "ver": 2026122006,
  "date": "2026-12-20",
- "notes": "English Language রিভিউ v172",
+ "notes": "যতিচিহ্ন সংশোধন v173",
  "words": 3927,
  "examQuestions": 2419,
  "cats": {
@@ -17,8 +17,8 @@
   "size": 1020349
  },
  "exam": {
-  "sha1": "4799645f4ac1ca6da7d0b5f44907f4f86b822c3f",
-  "size": 355580
+  "sha1": "155652f7d33e6745156246fece6727ba99f224ef",
+  "size": 355548
  },
  "books": {
   "sha1": "2eb30cbec3bea4a04aacc186d29e000c9efb53f9",
