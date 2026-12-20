@@ -1,16 +1,16 @@
 {
- "ver": 2026122018,
+ "ver": 2026122021,
  "date": "2026-12-20",
- "notes": "English ফ্ল্যাগ সিদ্ধান্ত (v174)",
+ "notes": "English Language রিভিউ ১০০১–২০০০: উত্তর সংশোধন, ডুপ্লিকেট মার্জ, সমৃদ্ধ ব্যাখ্যা",
  "exams": 837,
- "questions": 61187,
+ "questions": 61184,
  "q": {
-  "sha1": "648a4c7b9a2d0be1cd9a385de1de76a7fa1bd21d",
-  "size": 5298771
+  "sha1": "c84e0f14a446ec5fdd83f06a7edaea8f8810b3c8",
+  "size": 5297654
  },
  "x": {
-  "sha1": "51fe452725148691e40baf6ab2b396f6f6d0caea",
-  "size": 7129595
+  "sha1": "adb8b3ff76a70dff2cef102f949514b4ecd8f99d",
+  "size": 7220016
  },
  "img": [
   {
