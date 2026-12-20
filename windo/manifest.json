@@ -1,7 +1,7 @@
 {
- "ver": 2026122002,
+ "ver": 2026122003,
  "date": "2026-12-20",
- "notes": "v169",
+ "notes": "বাংলা ভাষা রিভিউ v170",
  "words": 3927,
  "examQuestions": 2419,
  "cats": {
@@ -17,8 +17,8 @@
   "size": 1020349
  },
  "exam": {
-  "sha1": "70e57aa994aa434a59c2ed372ce541a7f1a467e7",
-  "size": 355524
+  "sha1": "46e552edcf620ebb3138d603b8642dd75aaeeba4",
+  "size": 355580
  },
  "books": {
   "sha1": "2eb30cbec3bea4a04aacc186d29e000c9efb53f9",
