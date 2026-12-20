@@ -1,7 +1,7 @@
 {
- "ver": 2026122006,
+ "ver": 2026122007,
  "date": "2026-12-20",
- "notes": "যতিচিহ্ন সংশোধন v173",
+ "notes": "English ফ্ল্যাগ সিদ্ধান্ত v174",
  "words": 3927,
  "examQuestions": 2419,
  "cats": {
@@ -17,7 +17,7 @@
   "size": 1020349
  },
  "exam": {
-  "sha1": "0ebe07e0f1ae9a84caf4a049b653058ac4731edb",
+  "sha1": "3d9475b0a82fdc7c870aa6abbcbfe9185db51b59",
   "size": 357954
  },
  "books": {
