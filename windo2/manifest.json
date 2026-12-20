@@ -1,7 +1,7 @@
 {
- "ver": 2026122004,
+ "ver": 2026122005,
  "date": "2026-12-20",
- "notes": "ফ্ল্যাগ সিদ্ধান্ত v171",
+ "notes": "English Language রিভিউ v172",
  "words": 3927,
  "examQuestions": 2419,
  "cats": {
@@ -17,7 +17,7 @@
   "size": 1020349
  },
  "exam": {
-  "sha1": "c217242d8204c1542c973bedb2ca1e1a068b88d7",
+  "sha1": "61201d538a47e63d591e68d57632ba2f52cd759a",
   "size": 357984
  },
  "books": {

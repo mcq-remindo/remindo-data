@@ -1,16 +1,16 @@
 {
- "ver": 2026122014,
+ "ver": 2026122016,
  "date": "2026-12-20",
- "notes": "ফ্ল্যাগ সিদ্ধান্ত প্রয়োগ (v171)",
+ "notes": "English Language রিভিউ ১–১০০০ (v172)",
  "exams": 837,
- "questions": 61210,
+ "questions": 61187,
  "q": {
-  "sha1": "196cdb75b7aceb72769add3b3ad495a4e493f23c",
-  "size": 5304155
+  "sha1": "43a717e98c14468359a9e85a567fba60dc0ba128",
+  "size": 5303161
  },
  "x": {
-  "sha1": "851ab8ac1f2d30870df0c43363b423fd7b4fa204",
-  "size": 7083518
+  "sha1": "ce237813834867c41909e0887cb0b1df96f681c0",
+  "size": 7129011
  },
  "img": [
   {
