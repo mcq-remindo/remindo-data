@@ -1,14 +1,14 @@
 {
- "ver": 2026122009,
+ "ver": 2026122010,
  "date": "2026-12-21",
- "notes": "নতুন পরীক্ষা যোগ",
+ "notes": "ICT প্রশ্ন রিভিউ হালনাগাদ",
  "words": 3927,
- "examQuestions": 2433,
+ "examQuestions": 2434,
  "cats": {
   "syn": 670,
   "idiom": 595,
   "ant": 472,
-  "mean": 197,
+  "mean": 198,
   "blank": 264,
   "one": 235
  },
@@ -17,8 +17,8 @@
   "size": 1020349
  },
  "exam": {
-  "sha1": "1b64a7bc88a177b5dddb52b8ece60d090eeb126d",
-  "size": 358239
+  "sha1": "eaf45f12017c08583d9463cefc77b1cad094e8e2",
+  "size": 358589
  },
  "books": {
   "sha1": "2eb30cbec3bea4a04aacc186d29e000c9efb53f9",
