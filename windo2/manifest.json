@@ -1,7 +1,7 @@
 {
- "ver": 2026122015,
+ "ver": 2026122016,
  "date": "2026-12-21",
- "notes": "প্রশ্ন সংশোধন হালনাগাদ",
+ "notes": "Remindo v183-এর সাথে মিল",
  "words": 3927,
  "examQuestions": 2434,
  "cats": {
@@ -17,7 +17,7 @@
   "size": 1020349
  },
  "exam": {
-  "sha1": "b2d6e5ddc36e9e6cb91fa2aea7a6c814d8000aab",
+  "sha1": "66213f104ae91f1fed174a90a1b003f9d115d293",
   "size": 360999
  },
  "books": {
