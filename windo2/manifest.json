@@ -1,7 +1,7 @@
 {
- "ver": 2026122218,
+ "ver": 2026122219,
  "date": "2026-12-22",
- "notes": "Remindo রিপোর্ট W51–W52-এর সংশোধন",
+ "notes": "বাগ্‌ধারা সংশোধন",
  "words": 3927,
  "examQuestions": 2434,
  "cats": {
@@ -17,7 +17,7 @@
   "size": 1020349
  },
  "exam": {
-  "sha1": "ce6b9342c282ff02ceb811cf0fb10164eff7ada2",
+  "sha1": "073f68ebeb7d4bf7ad0b1c76a4bc56471e448447",
   "size": 360999
  },
  "books": {
