@@ -1,7 +1,7 @@
 {
- "ver": 2026122309,
+ "ver": 2026122310,
  "date": "2026-12-23",
- "notes": "আন্তর্জাতিক রিভিউ",
+ "notes": "ছোট সংশোধন",
  "words": 3927,
  "examQuestions": 2445,
  "cats": {
@@ -17,7 +17,7 @@
   "size": 1020349
  },
  "exam": {
-  "sha1": "e2ae4c0ec626d924b3582f89bf074375717a5ed6",
+  "sha1": "d3fbebcd24977369e22bdd1abfa675b1aef8cee9",
   "size": 363542
  },
  "books": {
