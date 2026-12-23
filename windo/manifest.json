@@ -1,7 +1,7 @@
 {
- "ver": 2026122310,
+ "ver": 2026122311,
  "date": "2026-12-23",
- "notes": "ছোট সংশোধন",
+ "notes": "ডুপ্লিকেট একীকরণ",
  "words": 3927,
  "examQuestions": 2445,
  "cats": {
@@ -17,7 +17,7 @@
   "size": 1020349
  },
  "exam": {
-  "sha1": "d3fbebcd24977369e22bdd1abfa675b1aef8cee9",
+  "sha1": "3e87835604e988d4a4f5fda845810b1943bb4094",
   "size": 363542
  },
  "books": {
