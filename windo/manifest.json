@@ -1,24 +1,24 @@
 {
- "ver": 2026122308,
+ "ver": 2026122309,
  "date": "2026-12-23",
- "notes": "রিভিউ রাউন্ড ৫",
+ "notes": "আন্তর্জাতিক রিভিউ",
  "words": 3927,
- "examQuestions": 2440,
+ "examQuestions": 2445,
  "cats": {
   "syn": 671,
   "idiom": 597,
   "ant": 472,
-  "mean": 200,
-  "blank": 264,
-  "one": 236
+  "mean": 201,
+  "blank": 265,
+  "one": 239
  },
  "dict": {
   "sha1": "88bb8a3ccbb44dc9e66df1201a739d31c7e1f737",
   "size": 1020349
  },
  "exam": {
-  "sha1": "6c0a0cd8212f6b5d2ee1cef030abfec72db5c55f",
-  "size": 361056
+  "sha1": "e2ae4c0ec626d924b3582f89bf074375717a5ed6",
+  "size": 363542
  },
  "books": {
   "sha1": "2eb30cbec3bea4a04aacc186d29e000c9efb53f9",
