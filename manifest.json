@@ -1,16 +1,16 @@
 {
- "ver": 2026122319,
- "date": "2026-12-23",
- "notes": "English Literature: পূর্ণ রিভিউ",
+ "ver": 2026122515,
+ "date": "2026-12-25",
+ "notes": "বাংলা সাহিত্য: পূর্ণ রিভিউ",
  "exams": 845,
- "questions": 59241,
+ "questions": 59037,
  "q": {
-  "sha1": "b18c334626d11e05bdf779561f29fd6c85b2987e",
-  "size": 5130366
+  "sha1": "8e3f035b00c515132006fff5edc51e2d67476421",
+  "size": 5112566
  },
  "x": {
-  "sha1": "11b945f3908527ceb8e82edc87d8639998cd253e",
-  "size": 13315044
+  "sha1": "e58bebfa7df40b8ae5822274a46566fce7527fcf",
+  "size": 13861248
  },
  "img": [
   {
