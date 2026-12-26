@@ -1,24 +1,24 @@
 {
- "ver": 2026122517,
- "date": "2026-12-25",
- "notes": "গণিত রিভিউ",
+ "ver": 2026122701,
+ "date": "2026-12-27",
+ "notes": "বাংলা ভাষা রিভিউ",
  "words": 3927,
- "examQuestions": 2454,
+ "examQuestions": 2456,
  "cats": {
   "syn": 671,
   "idiom": 597,
   "ant": 472,
-  "mean": 201,
+  "mean": 202,
   "blank": 269,
-  "one": 244
+  "one": 245
  },
  "dict": {
   "sha1": "88bb8a3ccbb44dc9e66df1201a739d31c7e1f737",
   "size": 1020349
  },
  "exam": {
-  "sha1": "02a6fab5d64fcd64fdf442303520bb5168b36b98",
-  "size": 368610
+  "sha1": "c9ae036afeb2862aa1db4049c5f983e6459f25c5",
+  "size": 369597
  },
  "books": {
   "sha1": "2eb30cbec3bea4a04aacc186d29e000c9efb53f9",
