@@ -1,7 +1,7 @@
 {
- "ver": 2026122707,
+ "ver": 2026122708,
  "date": "2026-12-27",
- "notes": "Remindo ডেটাবেস v203 অনুযায়ী হালনাগাদ",
+ "notes": "Remindo ডেটাবেস v204 অনুযায়ী হালনাগাদ",
  "words": 3927,
  "examQuestions": 2658,
  "cats": {
@@ -17,8 +17,8 @@
   "size": 1020349
  },
  "exam": {
-  "sha1": "0cb7c5d97b397fd28767e4bc4f6e2901c843c794",
-  "size": 1437789
+  "sha1": "de50eda9cfc3089845382c2013a2b508fc576d45",
+  "size": 1437761
  },
  "books": {
   "sha1": "2eb30cbec3bea4a04aacc186d29e000c9efb53f9",
