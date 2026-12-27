@@ -1,24 +1,24 @@
 {
- "ver": 2026122702,
+ "ver": 2026122703,
  "date": "2026-12-27",
- "notes": "বাংলা ভাষা রিভিউ ব্যাচ ৫৬–৭৩",
+ "notes": "English রিভিউ",
  "words": 3927,
- "examQuestions": 2493,
+ "examQuestions": 2674,
  "cats": {
-  "syn": 701,
-  "idiom": 599,
-  "ant": 477,
-  "mean": 202,
-  "blank": 269,
-  "one": 245
+  "syn": 707,
+  "idiom": 651,
+  "ant": 474,
+  "mean": 247,
+  "blank": 353,
+  "one": 242
  },
  "dict": {
   "sha1": "88bb8a3ccbb44dc9e66df1201a739d31c7e1f737",
   "size": 1020349
  },
  "exam": {
-  "sha1": "0fbb26475ea727118ff9ed3fd7e14fab5fd375c3",
-  "size": 377565
+  "sha1": "12867e749470b22d7b9e51860268bb32c5e41768",
+  "size": 1447666
  },
  "books": {
   "sha1": "2eb30cbec3bea4a04aacc186d29e000c9efb53f9",
