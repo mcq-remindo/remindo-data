@@ -1,16 +1,16 @@
 {
- "ver": 2026122713,
+ "ver": 2026122714,
  "date": "2026-12-27",
- "notes": "English Language: পূর্ণ রিভিউ (১১,৪৮৯ প্রশ্ন) — উত্তর সংশোধন, বহু-উত্তর, বাতিল, সমৃদ্ধ ব্যাখ্যা, নতুন সাব-টপিক, বিষয় স্থানান্তর ও ডুপ্লিকেট একীভূতকরণ",
+ "notes": "মানসিক দক্ষতা: ছবিযুক্ত ৩৯৭টি প্রশ্নের রিভিউ — চিত্রের স্থান ঠিক, উত্তর সংশোধন, নতুন ব্যাখ্যা, ডুপ্লিকেট মার্জ",
  "exams": 845,
- "questions": 56623,
+ "questions": 56595,
  "q": {
-  "sha1": "f6b0a18619b839df1ff3f29c8f7d89b172453092",
-  "size": 4935408
+  "sha1": "f66ba7eda18e38ba28845bc1a662f9ce8e1c30f5",
+  "size": 4932324
  },
  "x": {
-  "sha1": "d1194ca7ea1cc97fab83af9833e8d1d1e635cf80",
-  "size": 20159572
+  "sha1": "028cd4252cfb6b39a0326640e3b20bf2c1e71f0c",
+  "size": 20201293
  },
  "img": [
   {
@@ -32,6 +32,18 @@
    "size": 49648,
    "files": [
     "x4086_borner_ongsho.webp"
+   ]
+  },
+  {
+   "pack": "img_2026122714.zip",
+   "size": 41502,
+   "files": [
+    "2C3K0HTwaTBW9LH5t3U.webp",
+    "CxZSFga6RCYgmMkBd0o.webp",
+    "gHA3CZZljIds48lLxvo.webp",
+    "jLORpyAoKNAF54TUGQY.webp",
+    "xSQ0bxnYPZZl48oYXUE.webp",
+    "zfbOhUHxk2X7AqzJ00I.webp"
    ]
   }
  ]
