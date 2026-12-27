@@ -1,5 +1,5 @@
 {
- "ver": 2026122715,
+ "ver": 2026122716,
  "date": "2026-12-27",
  "notes": "Remindo DB update v211",
  "words": 3927,
@@ -17,7 +17,7 @@
   "size": 1020349
  },
  "exam": {
-  "sha1": "0a26420332b3d91f5cba2b0a0777ff66d0325b09",
+  "sha1": "77c31083bbcd41ee6635974bb42c4f3403991b4e",
   "size": 1423382
  },
  "books": {
