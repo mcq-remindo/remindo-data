@@ -1,7 +1,7 @@
 {
- "ver": 2026122718,
- "date": "2026-12-27",
- "notes": "Remindo DB update v213",
+ "ver": 2026122719,
+ "date": "2026-12-28",
+ "notes": "শব্দভান্ডার অপরিবর্তিত",
  "words": 3927,
  "examQuestions": 2626,
  "cats": {
@@ -17,7 +17,7 @@
   "size": 1020349
  },
  "exam": {
-  "sha1": "efdc7ea871de74f3e72a3a4844a58e8205e99af7",
+  "sha1": "1bc5f12e14e3ce4c033250730f7192513231ae32",
   "size": 1423382
  },
  "books": {
