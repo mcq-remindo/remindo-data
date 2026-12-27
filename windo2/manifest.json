@@ -1,7 +1,7 @@
 {
- "ver": 2026122711,
+ "ver": 2026122712,
  "date": "2026-12-27",
- "notes": "Remindo DB update v207",
+ "notes": "Remindo DB update v208",
  "words": 3927,
  "examQuestions": 2626,
  "cats": {
@@ -17,7 +17,7 @@
   "size": 1020349
  },
  "exam": {
-  "sha1": "1e7e719bfeae07bcca77d6a9d5e78c47e67bd303",
+  "sha1": "c2a3fd04323765fa666a70428753a73083295de4",
   "size": 1423382
  },
  "books": {
