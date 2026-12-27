@@ -1,15 +1,15 @@
 {
- "ver": 2026122710,
+ "ver": 2026122711,
  "date": "2026-12-27",
- "notes": "Remindo DB update v206",
+ "notes": "Remindo DB update v207",
  "words": 3927,
- "examQuestions": 2658,
+ "examQuestions": 2626,
  "cats": {
-  "syn": 705,
-  "idiom": 647,
-  "ant": 472,
-  "mean": 245,
-  "blank": 352,
+  "syn": 695,
+  "idiom": 645,
+  "ant": 463,
+  "mean": 243,
+  "blank": 343,
   "one": 237
  },
  "dict": {
@@ -17,8 +17,8 @@
   "size": 1020349
  },
  "exam": {
-  "sha1": "9353c2ec526645a36a98e990575b9a61f8f12d9a",
-  "size": 1430817
+  "sha1": "9a8555d218d4bde7902a6ccf7480ba08b29f5635",
+  "size": 1415286
  },
  "books": {
   "sha1": "2eb30cbec3bea4a04aacc186d29e000c9efb53f9",
