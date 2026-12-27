@@ -1,24 +1,24 @@
 {
- "ver": 2026122705,
+ "ver": 2026122706,
  "date": "2026-12-27",
- "notes": "বাংলা সাহিত্যের প্রশ্ন হালনাগাদ",
+ "notes": "Remindo প্রশ্নব্যাংক v202",
  "words": 3927,
- "examQuestions": 2674,
+ "examQuestions": 2658,
  "cats": {
-  "syn": 707,
-  "idiom": 651,
-  "ant": 474,
-  "mean": 247,
-  "blank": 353,
-  "one": 242
+  "syn": 705,
+  "idiom": 647,
+  "ant": 472,
+  "mean": 245,
+  "blank": 352,
+  "one": 237
  },
  "dict": {
   "sha1": "88bb8a3ccbb44dc9e66df1201a739d31c7e1f737",
   "size": 1020349
  },
  "exam": {
-  "sha1": "16359c0e5f8a64ccb9caad65db698ec3d1ee13c3",
-  "size": 1447666
+  "sha1": "6fcd527941a6450400637aaf0ad5ca2a12f754c6",
+  "size": 1440085
  },
  "books": {
   "sha1": "2eb30cbec3bea4a04aacc186d29e000c9efb53f9",
