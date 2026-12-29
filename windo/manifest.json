@@ -1,13 +1,13 @@
 {
- "ver": 2026122739,
+ "ver": 2026122740,
  "date": "2026-12-29",
- "notes": "Remindo DB v233",
+ "notes": "Remindo DB v234",
  "words": 3927,
- "examQuestions": 2642,
+ "examQuestions": 2640,
  "cats": {
-  "syn": 696,
+  "syn": 695,
   "idiom": 645,
-  "ant": 463,
+  "ant": 462,
   "mean": 253,
   "blank": 348,
   "one": 237
@@ -17,8 +17,8 @@
   "size": 1020349
  },
  "exam": {
-  "sha1": "5a7aa0b660ae9328fddbda028a2ab6f94fa6ad9b",
-  "size": 1419880
+  "sha1": "82a3837d87436c2ad4ce15f6ff1932dded866c3b",
+  "size": 1419224
  },
  "books": {
   "sha1": "2eb30cbec3bea4a04aacc186d29e000c9efb53f9",
