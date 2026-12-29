@@ -1,7 +1,7 @@
 {
- "ver": 2026122742,
+ "ver": 2026122743,
  "date": "2026-12-29",
- "notes": "Remindo DB v236",
+ "notes": "Remindo DB v237",
  "words": 3927,
  "examQuestions": 2640,
  "cats": {
@@ -17,7 +17,7 @@
   "size": 1020349
  },
  "exam": {
-  "sha1": "eb79a5693bedf3b11b80b9f40f28d2485c9854dd",
+  "sha1": "fe32d0fc91541cae6e6e1dbf6529350ea05dbdff",
   "size": 1419237
  },
  "books": {
