@@ -1,7 +1,7 @@
 {
- "ver": 2026122737,
+ "ver": 2026122738,
  "date": "2026-12-29",
- "notes": "NSI প্রশ্ন যুক্ত",
+ "notes": "Remindo DB v232",
  "words": 3927,
  "examQuestions": 2643,
  "cats": {
@@ -17,7 +17,7 @@
   "size": 1020349
  },
  "exam": {
-  "sha1": "7b40b4ec392fd5dc04cf54eae1d78bf3f1223ee2",
+  "sha1": "5de99b3ed40f1f4b39bd93f477f85b3752477d49",
   "size": 1420330
  },
  "books": {
