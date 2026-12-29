@@ -1,5 +1,5 @@
 {
- "ver": 2026122750,
+ "ver": 2026122751,
  "date": "2026-12-29",
  "notes": "ডেটা হালনাগাদ",
  "words": 3927,
@@ -17,7 +17,7 @@
   "size": 1020349
  },
  "exam": {
-  "sha1": "a5a5afbe1dd34acad64c0077472ccd5fd1870603",
+  "sha1": "cc7aac6ffd3efce875f8fa95ccbfd32fe430b4f6",
   "size": 1427353
  },
  "books": {
