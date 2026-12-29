@@ -1,15 +1,15 @@
 {
- "ver": 2026122736,
+ "ver": 2026122737,
  "date": "2026-12-29",
- "notes": "Remindo DB v230",
+ "notes": "NSI প্রশ্ন যুক্ত",
  "words": 3927,
- "examQuestions": 2626,
+ "examQuestions": 2643,
  "cats": {
-  "syn": 695,
-  "idiom": 645,
+  "syn": 696,
+  "idiom": 646,
   "ant": 463,
-  "mean": 243,
-  "blank": 343,
+  "mean": 253,
+  "blank": 348,
   "one": 237
  },
  "dict": {
@@ -17,8 +17,8 @@
   "size": 1020349
  },
  "exam": {
-  "sha1": "04d70f22bc93d727d98fe4944bcb2d518bd5a1c2",
-  "size": 1415286
+  "sha1": "7b40b4ec392fd5dc04cf54eae1d78bf3f1223ee2",
+  "size": 1420330
  },
  "books": {
   "sha1": "2eb30cbec3bea4a04aacc186d29e000c9efb53f9",
