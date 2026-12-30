@@ -1,6 +1,6 @@
 {
- "ver": 2026122758,
- "date": "2026-12-30",
+ "ver": 2026122759,
+ "date": "2026-12-31",
  "notes": "ডেটা হালনাগাদ",
  "words": 3927,
  "examQuestions": 2640,
@@ -17,8 +17,8 @@
   "size": 1020349
  },
  "exam": {
-  "sha1": "a3ce22d4e13e41e962aefe77ff16d5457ce5d774",
-  "size": 1419237
+  "sha1": "f5c5d32220f1be94696bb86a581ec697a1a8387a",
+  "size": 1419243
  },
  "books": {
   "sha1": "2eb30cbec3bea4a04aacc186d29e000c9efb53f9",
