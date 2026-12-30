@@ -1,12 +1,12 @@
 {
- "ver": 2026123101,
+ "ver": 2026123102,
  "date": "2026-12-31",
- "notes": "Job Wise-এ নতুন: NSI, দুদক (ACC), Petrobangla",
+ "notes": "Job Wise: Petrobangla ও গ্যাস কোম্পানি",
  "exams": 848,
  "questions": 56137,
  "q": {
-  "sha1": "9a8b3dfd4059d052b8c168387d5280249d8eea32",
-  "size": 4866526
+  "sha1": "3bb5c88ad05a12b8eca9b149cc8b6db93a387676",
+  "size": 4866611
  },
  "x": {
   "sha1": "41ca3a42e5dbab0784b23adbc089f76e4129f49b",
